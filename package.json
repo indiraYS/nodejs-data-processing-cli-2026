@@ -1,0 +1,13 @@
+{
+  "name": "js-data-processing-cli",
+  "version": "1.0.0",
+  "description": "data-processing-cli",
+  "license": "ISC",
+  "author": "Indira Yessimova",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
