@@ -1,5 +1,6 @@
 import readline from 'node:readline';
 import {EOL} from 'node:os';
+import {stat} from "./commands/logStats.js";
 
 
 process.on('SIGINT', function () {
@@ -17,6 +18,9 @@ async function main() {
         const command = parts[0]
 
         switch (command) {
+            case "log-stats":
+                stat(parts.slice(1))
+                break;
             default:
                 console.log(`Unexpected command ${command}`)
         }
